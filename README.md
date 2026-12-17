@@ -81,7 +81,7 @@ Follow these steps to run the project on your system:
 **Step 1: Clone the Repository**
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+gh repo clone ranoosingh25/Fashion_Relational_Database
 ```
 
 **Step 2: Open SQL Server Management Studio**
